@@ -4,7 +4,7 @@
 
 [Home](Home.md) • [About](About.md) • [GitHub](https://github.com/ProgrammerNomad/Email-Address-Extractor) • [Issues](https://github.com/ProgrammerNomad/Email-Address-Extractor/issues)
 
-Email Address Extractor © 2024 [Shiv Singh](https://github.com/ProgrammerNomad). Released under [MIT License](../LICENSE).
+Email Address Extractor © 2025 [Shiv Singh](https://github.com/ProgrammerNomad). Released under [MIT License](../LICENSE).
 
 <a href="https://github.com/ProgrammerNomad/Email-Address-Extractor/stargazers">
   <img src="https://img.shields.io/github/stars/ProgrammerNomad/Email-Address-Extractor?style=social" alt="GitHub stars">
